@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "vhxqa2.com",
+        "vimeo-staging.com",
+        "vimeo.fr",
+        "vimeo.com",
+        "vhx.tv",
+        "vimeocdn.com",
+        "vimeobusiness.com",
+        "vimeoondemand.com",
+        "vimeo-staging2.com",
+        "vimeogoods.com",
+        "vhxqa1.com",
+        "vhxqa4.com",
+        "vhxqa3.com",
+        "livestream.com",
+        "vhxqa6.com",
+        "vimeostatus.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "dandanzan.com",
+        "com-hs-hkdy.com",
+        "343480.com",
+        "baduziyuan.com",
+        "czybjz.com",
+        "fjhps.com",
+        "kuyunbo.club"
+      ]
+    }
+  ]
+}

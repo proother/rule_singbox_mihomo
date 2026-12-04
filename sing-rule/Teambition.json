@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "teambitionapis.com",
+        "tbapp.com",
+        "tburl.in",
+        "today.ai",
+        "teambition.com",
+        "teambition.io",
+        "teambition.net",
+        "talk.ai",
+        "project.ai",
+        "jianliao.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "helloid.cn",
+        "itrus.com",
+        "mingjian365.cn",
+        "dcocsp.cn",
+        "fxg365.cn",
+        "nowhttps.com",
+        "6rencn.com",
+        "itruscloud.com",
+        "itrus.com.cn",
+        "yunssl.cn",
+        "4006663999.cn",
+        "itrusign.cn",
+        "mingjian365.com",
+        "itrus.cn",
+        "mj365.vip",
+        "itrusign.com",
+        "ev-ssl.com.cn",
+        "mingjian365.net",
+        "ev-ssl.cn",
+        "mj365.club",
+        "yunssl.com",
+        "itrus.net.cn",
+        "mj365.site"
+      ]
+    }
+  ]
+}

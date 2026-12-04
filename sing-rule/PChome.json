@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "pchomepay.com.tw",
+        "pcloud.tw",
+        "pchome.com.tw",
+        "ecimg.tw",
+        "ecapi-pchome.cdn.hinet.net"
+      ]
+    }
+  ]
+}

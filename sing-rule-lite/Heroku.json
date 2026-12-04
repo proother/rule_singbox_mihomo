@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "herokuapp.com",
+        "herokucdn.com",
+        "heroku.me",
+        "heroku.com",
+        "herokussl.com",
+        "herokucharge.com",
+        "codeish.co",
+        "heroku-charge.com",
+        "heroku-app.com",
+        "codei.sh",
+        "heroku.co",
+        "codeish.io"
+      ]
+    }
+  ]
+}

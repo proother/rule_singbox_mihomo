@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "warmchina121.com",
+        "ecpan.cn",
+        "migucdn.cn",
+        "139.com",
+        "monternet.com",
+        "cxzx10086.cn",
+        "migucloud.com",
+        "cmecloud.cn",
+        "migugk.com",
+        "migufm.com",
+        "lovev.cn",
+        "lovev.com",
+        "fetionpic.com",
+        "12530.com",
+        "chinamobiledevice.com",
+        "fxltsbl.com",
+        "10086.cn",
+        "miguvideo.com",
+        "fetion-portal.com",
+        "10086kuaixiu.com",
+        "cmdcl.cn",
+        "cmdcxls.com",
+        "zdsdp.com",
+        "chinamobile.com",
+        "andfx.cn",
+        "migu.cn",
+        "cmicrwx.cn",
+        "cmccb2b.com",
+        "chinamobileltd.com",
+        "miguvideo.com.cn",
+        "mmarket6.com",
+        "migutv.com",
+        "cmvideo.cn",
+        "andfx.net",
+        "migucc.cn",
+        "cmpassport.com",
+        "mmarket.com"
+      ],
+      "ip_cidr": [
+        "117.161.2.5/32",
+        "117.161.2.5/32"
+      ]
+    }
+  ]
+}

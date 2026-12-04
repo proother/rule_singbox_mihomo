@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "api.imem.app",
+        "api.swiftgram.app"
+      ],
+      "domain_suffix": [
+        "t.me",
+        "legra.ph",
+        "tx.me",
+        "graph.org",
+        "telegramdownload.com",
+        "telesco.pe",
+        "tdesktop.com",
+        "telegram-cdn.org",
+        "usercontent.dev",
+        "telegram.dog",
+        "quiz.directory",
+        "contest.com",
+        "telegram.org",
+        "cdn-telegram.org",
+        "mbrx.app",
+        "telegram.space",
+        "stel.com",
+        "telega.one",
+        "telegram.me",
+        "tg.dev",
+        "telegra.ph",
+        "comments.app"
+      ],
+      "domain_keyword": [
+        "nicegram"
+      ],
+      "ip_cidr": [
+        "91.108.0.0/16",
+        "2001:b28:f23f::/48",
+        "196.55.216.167/32",
+        "109.239.140.0/24",
+        "2001:b28:f23f::/48",
+        "2a0a:f280::/29",
+        "2001:b28:f23c::/47",
+        "149.154.160.0/20",
+        "196.55.216.167/32",
+        "5.28.192.0/18",
+        "2001:b28:f23c::/47",
+        "2a0a:f280::/29",
+        "139.59.210.98/32",
+        "5.28.192.0/18",
+        "2001:67c:4e8::/48",
+        "149.154.160.0/20",
+        "139.59.210.98/32",
+        "91.108.0.0/16",
+        "109.239.140.0/24",
+        "2001:67c:4e8::/48"
+      ]
+    }
+  ]
+}

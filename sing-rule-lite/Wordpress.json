@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "w.org",
+        "wp-themes.com",
+        "wpvip.com",
+        "wordpress.tv",
+        "wordpress.com",
+        "wordpress.org",
+        "wp.com",
+        "videopress.com"
+      ]
+    }
+  ]
+}

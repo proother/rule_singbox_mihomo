@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "amplitude.com",
+        "readdle.com",
+        "hockeyapp.net",
+        "firebaseio.com",
+        "smartmailcloud.com"
+      ]
+    }
+  ]
+}

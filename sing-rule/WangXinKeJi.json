@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "xylive.tv",
+        "ionecloud.cn",
+        "onethingc.com",
+        "onethingpcs.com",
+        "xycdn.com",
+        "onethingtech.net",
+        "xunleioa.com",
+        "wzhibo.tv",
+        "wezhibo.tv",
+        "seekr.com.cn",
+        "onethingtech.com.cn",
+        "onethingd.com",
+        "uhabo.com",
+        "xycloud.com",
+        "kuiniuca.com",
+        "wzhibo.net",
+        "peiluyou.com",
+        "onethingn.com",
+        "onethingcloud.cn",
+        "miuapp.com.cn",
+        "hiveshared.com",
+        "onethingcloud.com",
+        "walk-live.com",
+        "wezhibo.net",
+        "onething.net",
+        "0101cdn.com"
+      ]
+    }
+  ]
+}

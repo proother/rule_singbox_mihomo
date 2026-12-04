@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "pushcfg.com",
+        "jchat.io",
+        "jsurvey.cn",
+        "s0n.cn",
+        "jvoice.cn",
+        "kc9.cn",
+        "jpush.io",
+        "japps.cn",
+        "42r.cn",
+        "n0q.cn",
+        "5566ua.com",
+        "aurorapush.cn",
+        "jiguang.cn",
+        "jmlk.co",
+        "jpush.cn",
+        "e0n.cn",
+        "jpushoa.com",
+        "easytomessage.com"
+      ]
+    }
+  ]
+}

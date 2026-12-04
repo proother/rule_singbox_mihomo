@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "aqara.com",
+        "lumiunited.cn",
+        "aqara.com.cn",
+        "lumiunited.com",
+        "lumiunited.com.cn",
+        "aqara.cn"
+      ]
+    }
+  ]
+}

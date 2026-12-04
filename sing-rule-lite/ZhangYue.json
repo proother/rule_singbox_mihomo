@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "corp3g.cn",
+        "palmestore.cn",
+        "zhi3.net",
+        "z3.cn",
+        "zuoshujiang.com",
+        "zhangyue.com",
+        "ireader.com",
+        "zhangyue01.com",
+        "zhangyue.net",
+        "transmonkey.cn",
+        "ireader.live",
+        "ireaderm.net",
+        "palmebook.com",
+        "transmonkey.com",
+        "palmeread.cn",
+        "iremaker.com",
+        "transmonkey.net",
+        "zhi3.com.cn",
+        "ireader.mobi",
+        "ireader.com.cn",
+        "zhangyue02.com",
+        "zhangyue03.com",
+        "palmestore.com",
+        "palmeread.com",
+        "ireaderm.com",
+        "mgcube.cn"
+      ]
+    }
+  ]
+}

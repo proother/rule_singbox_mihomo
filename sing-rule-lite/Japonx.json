@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "japronx.com",
+        "japonx.net",
+        "japronx.vip",
+        "japronx.net",
+        "japonx.vip",
+        "japronx.tv",
+        "japonx.tv",
+        "japonx.com"
+      ],
+      "domain_keyword": [
+        "japonx",
+        "japronx"
+      ]
+    }
+  ]
+}

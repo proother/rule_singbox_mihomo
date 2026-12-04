@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "unityedu.com",
+        "unityedu.com.cn",
+        "multiplay.cn",
+        "unityedu.cn",
+        "unity.com",
+        "unity.cn",
+        "unity3d.com",
+        "unity3dusercontent.com",
+        "unitychina.cn"
+      ],
+      "process_name": [
+        "UnityHub.exe"
+      ]
+    }
+  ]
+}

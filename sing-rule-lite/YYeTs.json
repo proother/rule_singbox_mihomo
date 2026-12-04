@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "got002.com",
+        "zimuzu.com",
+        "p4pfile.com",
+        "rrys2020.com",
+        "yyets.com",
+        "zmzapi.net",
+        "jstucdn.com",
+        "zimuzu.tv",
+        "zmz2019.com",
+        "zimuzu.io",
+        "zmz004.com",
+        "zmz001.com",
+        "rrysapp.com",
+        "zmzfile.com",
+        "rrys2019.com",
+        "zmz003.com",
+        "got001.com",
+        "zmz002.com",
+        "playcvn.com",
+        "rrys.tv",
+        "zmzapi.com"
+      ]
+    }
+  ]
+}

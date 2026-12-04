@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "nbcstreaming.sc.omtrdc.net"
+      ],
+      "domain_suffix": [
+        "nbcsports.h-cdn.com",
+        "usanetwork.com",
+        "msnbc.com",
+        "oxygen.com",
+        "nbc-sports.go-vip.net",
+        "nbc.co",
+        "peacocktv.com",
+        "eonline.com",
+        "cnbcfm.com",
+        "telemundo.com",
+        "s-nbcnews.com",
+        "nbcudigitaladops.com",
+        "bravotv.com",
+        "cnbc.com",
+        "nbcuni.com",
+        "nbc.com",
+        "nbcnews.com",
+        "eluniverso.com",
+        "syfy.com",
+        "universalkids.com",
+        "nbcsports.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "grpindex.com",
+        "mzhen.com",
+        "withwinds.com",
+        "touchjoin.com",
+        "mzfile.com",
+        "mzhen.cn",
+        "miaozhen.com",
+        "mzsvn.com",
+        "momentad.com",
+        "mlt.pub",
+        "stfile.com",
+        "admonitor.org",
+        "supertool.net.cn",
+        "touchjoint.com",
+        "xueto.com",
+        "3wnet.cn",
+        "withdata.cn",
+        "miaozhen.cn"
+      ]
+    }
+  ]
+}

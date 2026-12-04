@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "wy213.net",
+        "wy213.com",
+        "ali213.net",
+        "qu2345.com",
+        "iyouxia.com",
+        "158c.com",
+        "fhyx.com",
+        "fengyx.com"
+      ]
+    }
+  ]
+}

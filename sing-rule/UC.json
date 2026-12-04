@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "xmq123.cn",
+        "ucweb.com.cn",
+        "zjbuc.com",
+        "tinyppa.cn",
+        "uc-test.cn",
+        "ucweb.cn",
+        "minippa.cn",
+        "uc123.com",
+        "myquark.cn",
+        "babymoment.net",
+        "ubibibi.com",
+        "coolppa.cn",
+        "effirst.com",
+        "effirst.cn",
+        "hdyzx.cn",
+        "qingzhou.biz",
+        "u-mob.cn",
+        "blovestorm.com",
+        "tinyap2.cn",
+        "uc.cn",
+        "uflowx.com",
+        "ucweb.com",
+        "zjbuc.cn",
+        "zjbuc.com.cn",
+        "yun.cn",
+        "qingzhou.pro",
+        "tinypap.cn",
+        "qingzhou.ltd",
+        "ucfly.com",
+        "uc-test.com",
+        "xiaomengquan.cn",
+        "ucdesk.cn",
+        "babybubble.cn",
+        "appsmall.mobi",
+        "open-uc.cn",
+        "tinya1.cn",
+        "appchaoshi.cn",
+        "quark.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "mogucdn.com",
+        "mogujielive.com",
+        "styledata.cn",
+        "linkeye.net",
+        "mogu.com",
+        "mogujie.com",
+        "juangua.com",
+        "meili-inc.com",
+        "xdgogogo.com",
+        "uniny.com"
+      ]
+    }
+  ]
+}

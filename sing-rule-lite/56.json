@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "somama.com",
+        "icaneasy.com",
+        "qianfan.tv",
+        "56.com",
+        "vicovico.com",
+        "56imgs.com",
+        "56img.com",
+        "v-56.com",
+        "qf.com.cn",
+        "icanvideo.com"
+      ]
+    }
+  ]
+}

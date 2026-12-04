@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "avlyun.net",
+        "avlinsight.com",
+        "antiy.com",
+        "antiy.net.cn",
+        "avlsec.com",
+        "avlyun.org",
+        "avlyun.com",
+        "cloud-backup.com.cn",
+        "antiycloud.com",
+        "antiy.cn",
+        "avlyun.cn"
+      ]
+    }
+  ]
+}

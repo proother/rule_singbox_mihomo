@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "rarbg.unblocked.vc",
+        "rarbgmirror.xyz",
+        "rarbgmirror.com",
+        "rarbgs.com",
+        "rarbg.to",
+        "proxyrarbg.org",
+        "rarbgunblock.com",
+        "rarbgproxy.org",
+        "rarbgway.org",
+        "rarbgaccess.org",
+        "rarbggo.org",
+        "rarbgprx.org",
+        "rarbg.is",
+        "rarbg.bypassed.org",
+        "dyncdn.me",
+        "rarbgto.org",
+        "rarbgmirror.org",
+        "rarbg.link",
+        "rarbg.me",
+        "rarbgget.org",
+        "rarbgaccessed.org",
+        "rarbgunblock.org"
+      ]
+    }
+  ]
+}

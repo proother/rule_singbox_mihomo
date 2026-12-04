@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "dmhmusic.com",
+        "qianqian.com",
+        "submusic.cn",
+        "91q.com",
+        "ttplayer.com",
+        "youyou001.com",
+        "taihe.com",
+        "youyou.com"
+      ]
+    }
+  ]
+}

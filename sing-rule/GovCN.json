@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "sqpx.org",
+        "wsglw.net",
+        "91huayi.net",
+        "scncrc.com",
+        "huayi.cn",
+        "huayiyuan.com",
+        "roboticsurg301.net",
+        "heart301.cn",
+        "wsglw.com",
+        "shiyanma.org.cn",
+        "henancme.net",
+        "91huayi.cn",
+        "robot301.net",
+        "91huayi.com",
+        "gov.cn",
+        "huayiweibo.com"
+      ]
+    }
+  ]
+}

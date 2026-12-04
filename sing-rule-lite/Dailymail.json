@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "dailym.ai",
+        "mailhealth.com",
+        "mailonline.co.uk",
+        "mol.im",
+        "thisismoney.co.uk",
+        "dailymail.com.au",
+        "anm.co.uk",
+        "thismon.ee",
+        "mailonsunday.co.uk",
+        "metro.co.uk",
+        "mailonline.com",
+        "dailymail.co.uk",
+        "mailonsunday.ie",
+        "dailymail.dk",
+        "dmgmediaprivacy.co.uk",
+        "dailymailonline.com",
+        "dailymail.com"
+      ]
+    }
+  ]
+}

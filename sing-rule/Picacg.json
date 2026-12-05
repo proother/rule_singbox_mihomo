@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bikac.xyz",
+        "picacgp.com",
+        "bikaa.xyz",
+        "picacgy.com",
+        "bikaios.xyz",
+        "wikawika.xyz",
+        "picacomic.xyz",
+        "manhuabika.com",
+        "picacn.xyz",
+        "picacomic.com"
+      ]
+    }
+  ]
+}

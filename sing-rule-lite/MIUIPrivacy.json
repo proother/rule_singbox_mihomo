@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "a0.app.xiaomi.com",
+        "log.avlyun.sec.intl.miui.com",
+        "rom.pt.miui.srv",
+        "miui-fxcse.avlyun.com",
+        "ccc.sys.miui.com",
+        "data.mistat.xiaomi.com",
+        "etl-xlmc-ssl.sandai.net",
+        "log.ad.xiaomi.com",
+        "cn.app.chat.xiaomi.net",
+        "logupdate.avlyun.sec.miui.com",
+        "m.track.ad.xiaomi.com",
+        "update.avlyun.sec.miui.com",
+        "idm.api.io.mi.com",
+        "qsb.browser.miui.srv",
+        "miav-cse.avlyun.com",
+        "ixav-cse.avlyun.com",
+        "diagnosis.ad.xiaomi.com",
+        "sdkconfig.ad.xiaomi.com",
+        "tracking.miui.com",
+        "api.installer.xiaomi.com",
+        "jupiter.sys.miui.com",
+        "sdkconf.avlyun.com",
+        "mazu.sec.miui.com",
+        "metok.sys.miui.com",
+        "api.jr.mi.com",
+        "flash.sec.miui.com",
+        "tmfsdk.m.qq.com",
+        "ssl-cdn.static.browser.mi-img.com",
+        "auth.be.sec.miui.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "download3.epicgames.com",
+        "assets2.xboxlive.com",
+        "uplaypc-s-ubisoft.cdn.ubionline.com.cn",
+        "kr.cdn.blizzard.com",
+        "download2.epicgames.com",
+        "steam.naeu.qtlglb.com",
+        "steampipe-kr.akamaized.net",
+        "download.hikarifield.co.jp",
+        "gamedownloads-rockstargames-com.akamaized.net",
+        "us.cdn.blizzard.com",
+        "download.dm.origin.com",
+        "gog-cdn-lumen.secure2.footprint.net",
+        "content.cdp.bethesda.net",
+        "download.cdp.bethesda.net",
+        "level3.blizzard.com",
+        "steam.ru.qtlglb.com",
+        "steam.eca.qtlglb.com",
+        "client.hikarifield.co.jp",
+        "download.epicgames.com",
+        "steampipe.akamaized.net",
+        "download4.epicgames.com",
+        "xvcf1.xboxlive.com",
+        "blzddistkr1-a.akamaihd.net",
+        "edge.steam-dns.top.comcast.net",
+        "ssl-lvlt.cdn.ea.com",
+        "eu.cdn.blizzard.com",
+        "packagespc.xboxlive.com",
+        "steampipe-partner.akamaized.net",
+        "xvcf2.xboxlive.com",
+        "epicgames-download1.akamaized.net",
+        "fastly-download.epicgames.com",
+        "origin-a.akamaihd.net",
+        "assets1.xboxlive.com",
+        "steamusercontent-a.akamaihd.net",
+        "blizzard.gcdn.cloudn.co.kr",
+        "blzddist1-a.akamaihd.net"
+      ],
+      "domain_suffix": [
+        "dyn.riotcdn.net",
+        "steamcontent.com",
+        "cdn.ubi.com"
+      ]
+    }
+  ]
+}

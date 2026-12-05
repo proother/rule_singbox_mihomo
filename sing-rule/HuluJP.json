@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "hulu.jp",
+        "yb.uncn.jp",
+        "hjholdings.jp",
+        "happyon.jp",
+        "streaks.jp"
+      ]
+    }
+  ]
+}

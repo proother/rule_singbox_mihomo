@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "globalsign.nl",
+        "globalsign.fr",
+        "globalsign.com.hk",
+        "globalsign-media.com",
+        "globalsign.com.sg",
+        "globalsign.ch",
+        "globalsign.net",
+        "globalsign.be",
+        "globalsign.es",
+        "globalsign.eu",
+        "globalsign.co.uk",
+        "globalsign.com.au",
+        "globalsign.com"
+      ]
+    }
+  ]
+}

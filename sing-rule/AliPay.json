@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "alipaydev.com",
+        "sinopayment.com.cn",
+        "alipay.com",
+        "alipay.com.cn",
+        "alipayplus.com",
+        "alipaymo.com",
+        "luohanacademy.com",
+        "alipay.hk",
+        "alipay-eco.com",
+        "alipaylog.com",
+        "alipay-corp.com",
+        "alipaydns.com",
+        "alipay",
+        "alipaydesign.com",
+        "alipayeshop.com",
+        "alipay.cn",
+        "alipay-inc.com",
+        "alipayobjects.com",
+        "alipay.net",
+        "alipay-traffic.com",
+        "ifaa.org.cn"
+      ]
+    }
+  ]
+}

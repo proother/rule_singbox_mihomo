@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cloudsee.net",
+        "xunvision.com",
+        "afdvr.cc",
+        "jovision.cn",
+        "sunywo.com",
+        "soovvi.com",
+        "cloudseetech.com",
+        "aiwei365.net.cn",
+        "aiwei365.com.cn",
+        "jovisionai.com",
+        "cloudsee.com",
+        "jovision.com",
+        "jovmall.com",
+        "nvsip.com",
+        "jovetech.cn",
+        "jovcloud.com",
+        "jovetech.com"
+      ]
+    }
+  ]
+}

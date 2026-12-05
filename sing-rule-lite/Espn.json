@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "espn.hb.omtrdc.net",
+        "espn.api.edge.bamgrid.com",
+        "espndotcom.tt.omtrdc.net"
+      ],
+      "domain_suffix": [
+        "espncdn.com",
+        "dtci.co",
+        "espn.com",
+        "watchespn.com",
+        "espnqa.com",
+        "espn.co.uk",
+        "dtci.technology",
+        "espn.net"
+      ]
+    }
+  ]
+}

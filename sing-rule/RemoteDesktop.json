@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "process_name": [
+        "ToDesk_Service.exe",
+        "CrashReport.exe",
+        "ToDesk_Session.exe",
+        "SunloginClient.exe",
+        "DriverInstaller.exe",
+        "ToDesk.exe",
+        "ToDesk_Setup.exe",
+        "mstsc.exe",
+        "devcon.exe"
+      ]
+    }
+  ]
+}

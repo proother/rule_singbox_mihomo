@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "maozhuar.com",
+        "hj-dog.com",
+        "fldvz.cn",
+        "maozhuar.com.cn",
+        "lzcmm9x.cn",
+        "97973.com",
+        "maozhuar.cn",
+        "ljnvb.cn",
+        "smmdn.cn",
+        "xcmy0.cn",
+        "97973.com.cn",
+        "carrydj.com",
+        "shsyfzq.cn",
+        "xuanyaodang.com",
+        "sylqmn.cn",
+        "xuanyaodang.net",
+        "jyjqdn.cn",
+        "youmengchuangxiang.com",
+        "lccnxn.cn",
+        "xuanyaodang.cn",
+        "yblxyp.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "blovestorm.com",
+        "qingzhou.ltd",
+        "ucdesk.cn",
+        "uc-test.cn",
+        "quark.cn",
+        "tinypap.cn",
+        "zjbuc.cn",
+        "appsmall.mobi",
+        "effirst.cn",
+        "babybubble.cn",
+        "ucweb.com.cn",
+        "tinyap2.cn",
+        "myquark.cn",
+        "xmq123.cn",
+        "yun.cn",
+        "tinya1.cn",
+        "qingzhou.biz",
+        "babymoment.net",
+        "open-uc.cn",
+        "tinyppa.cn",
+        "hdyzx.cn",
+        "ucweb.cn",
+        "effirst.com",
+        "zjbuc.com",
+        "ucfly.com",
+        "uc-test.com",
+        "uc.cn",
+        "u-mob.cn",
+        "uflowx.com",
+        "appchaoshi.cn",
+        "qingzhou.pro",
+        "ubibibi.com",
+        "ucweb.com",
+        "xiaomengquan.cn",
+        "minippa.cn",
+        "coolppa.cn",
+        "uc123.com",
+        "zjbuc.com.cn"
+      ]
+    }
+  ]
+}

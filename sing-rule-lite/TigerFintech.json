@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "tigerbbs.cn",
+        "itiger.com",
+        "tigerbrokers.net",
+        "itigerup.com",
+        "tigertcp.cn",
+        "tigerfintech.com",
+        "zhijianfengyi.com",
+        "tigerbbs.com",
+        "tbdesk.com",
+        "zhijianfengyi.cn",
+        "laohu8.com",
+        "skytigris.cn",
+        "itigergrowtha.com",
+        "play-analytics.com",
+        "iotaskyty.com",
+        "tigr.link",
+        "ftfast.com",
+        "iotaskyt.com",
+        "xiaohu8.com"
+      ]
+    }
+  ]
+}

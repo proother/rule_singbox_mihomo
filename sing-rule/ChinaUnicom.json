@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "unicomgd.com",
+        "unicompayment.com",
+        "wo.com.cn",
+        "chinaunicomglobal.com",
+        "10010.com.cn",
+        "wobaif.com",
+        "gd165.com",
+        "gd10010.cn",
+        "unicompayment.cn",
+        "e-engine.com.cn",
+        "chinaunicom.com.hk",
+        "unicompayment.net",
+        "17wo.cn",
+        "cu5gaia.cn",
+        "cupb.cn",
+        "chinaunicom.com",
+        "cuecp.cn",
+        "10010.net",
+        "wo.cn",
+        "gd116114.net.cn",
+        "cu5gaia.com",
+        "mychinaunicom.com",
+        "unimip.cn",
+        "chinaunicom.com.cn",
+        "10010.com",
+        "chinaunicombidding.cn",
+        "10010.cn",
+        "wom186.com",
+        "chinaunicom.cn",
+        "unicompayment.org",
+        "mucfc.com",
+        "wo-link.tech",
+        "gnoc.com.cn"
+      ],
+      "ip_cidr": [
+        "113.200.56.63/32",
+        "113.200.56.63/32"
+      ]
+    }
+  ]
+}

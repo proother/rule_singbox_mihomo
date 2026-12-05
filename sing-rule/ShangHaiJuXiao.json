@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "mdvdns.com",
+        "mediav.com",
+        "kuaishuru.net",
+        "bubuying.net",
+        "mvad.com"
+      ]
+    }
+  ]
+}

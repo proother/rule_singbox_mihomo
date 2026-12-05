@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "huanpeng.com",
+        "sixresource.cn",
+        "6staticcdn.cn",
+        "webimgs.cn",
+        "wwwstatic.cn",
+        "sixstatic.cn",
+        "ccpod.com",
+        "6imgcss.cn",
+        "luyanhui.com",
+        "6webimg.cn",
+        "6.com.cn",
+        "xiu123.cn",
+        "faceroom.cn",
+        "imgjs6.cn",
+        "footbig.com",
+        "6static.cn",
+        "6.cn",
+        "6resource.cn",
+        "6rooms.com"
+      ]
+    }
+  ]
+}

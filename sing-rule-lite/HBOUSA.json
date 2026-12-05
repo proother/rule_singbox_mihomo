@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "wmff.warnermediacdn.com"
+      ],
+      "domain_suffix": [
+        "maxgo.com",
+        "hbomaxdash.s.llnwi.net",
+        "hbomax.com",
+        "h264.io",
+        "max.com",
+        "cinemax.com",
+        "hbomaxcdn.com",
+        "discomax.com",
+        "hbonow.com"
+      ]
+    }
+  ]
+}

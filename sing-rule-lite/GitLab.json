@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "gitlab-static.net",
+        "gitter.im",
+        "gitter-static.net",
+        "gitlab-assets.oss-cn-hongkong.aliyuncs.com",
+        "gitlab.com",
+        "gitlab.net"
+      ]
+    }
+  ]
+}

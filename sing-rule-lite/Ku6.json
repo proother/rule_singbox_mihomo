@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "juchang.com.cn",
+        "ku6.cn",
+        "weiguan.com",
+        "ku6cdn.com",
+        "ku6.net",
+        "ku6.com",
+        "ku6img.com",
+        "ku6.com.cn",
+        "feedsp.com",
+        "ku6vms.com",
+        "juchang.cn"
+      ]
+    }
+  ]
+}

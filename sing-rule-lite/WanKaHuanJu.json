@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "so-quick.cn",
+        "daxianglink.cn",
+        "daxianglingke.com.cn",
+        "gm825.cn",
+        "quickapp.cn",
+        "gdsa.com",
+        "daxianglingke.com",
+        "mhacn.com.cn",
+        "wankacn.com",
+        "wankamall.com",
+        "gm825.com.cn",
+        "daxianglink.com.cn",
+        "daxianglingke.cn",
+        "ita-alliance.com",
+        "itgsa.com",
+        "quickingdata.com",
+        "daxianglink.com",
+        "mhacn.cn",
+        "gm825.net",
+        "shenyinhudong.cn",
+        "wankacn.net",
+        "shenyinhudong.com",
+        "mhacn.com",
+        "hapjs.org",
+        "quicklyopen.com",
+        "gm825.com",
+        "wankacn.com.cn",
+        "wankacn.cn",
+        "mhacn.net"
+      ]
+    }
+  ]
+}

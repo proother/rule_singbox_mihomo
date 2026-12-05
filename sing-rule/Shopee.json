@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "shopee.com",
+        "shopee.com.my",
+        "shp.ee",
+        "shopee.cn",
+        "shopee.vn",
+        "shopee.com.mx",
+        "shopee.id",
+        "shopee.cl",
+        "shopee.com.br",
+        "shopee.tw",
+        "shopee.com.co",
+        "shopee.co.id",
+        "shopee.es",
+        "shopee.ph",
+        "shopee.in",
+        "shopeesz.com",
+        "shopee.co.th",
+        "shopee.sg",
+        "shopee.io",
+        "shopeemobile.com",
+        "shopee.fr"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "rapidssl.com",
+        "thawte.de",
+        "digitalcertvalidation.com",
+        "digicert.cn",
+        "freessl.com",
+        "thawte.com",
+        "quovadisglobal.com",
+        "dcocsp.cn",
+        "geotrust.com",
+        "thawte.fr",
+        "digicert.com",
+        "public-trust.com",
+        "digicert-validation.com",
+        "digicert-cn.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "slife.xy-asia.com",
+        "wup.imtt.qq.com",
+        "apd-pcdnwxlogin.teg.tencent-cloud.net",
+        "soup.v.qq.com",
+        "dldir1.qq.com",
+        "btrace.qq.com",
+        "vweixinf.tc.qq.com",
+        "weixin110.qq.com"
+      ],
+      "domain_suffix": [
+        "wx.gtimg.com",
+        "wechatos.net",
+        "up-hl.3g.qq.com",
+        "wx.qq.com",
+        "yun-hl.3g.qq.com",
+        "wechatpay.com",
+        "wechatlegal.net",
+        "wxapp.tc.qq.com",
+        "wechat.com",
+        "map.qq.com",
+        "iot-tencent.com",
+        "weixin.com",
+        "qpic.cn",
+        "servicewechat.com",
+        "qlogo.cn",
+        "lbs.gtimg.com",
+        "weixinsxy.com",
+        "weixin.qq.com",
+        "tenpay.com",
+        "weixinbridge.com",
+        "vweixinthumb.tc.qq.com",
+        "wxs.qq.com"
+      ]
+    }
+  ]
+}

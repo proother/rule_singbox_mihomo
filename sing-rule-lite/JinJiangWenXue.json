@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "chaba123.com",
+        "jjwxc.net",
+        "jjwxc.cn",
+        "jjwxc.com",
+        "jjycw.net",
+        "jjwxc.org",
+        "robook.com"
+      ]
+    }
+  ]
+}

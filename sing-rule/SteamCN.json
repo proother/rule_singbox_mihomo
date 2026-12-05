@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "xz.pphimalayanrt.com",
+        "st.dl.eccdnx.com",
+        "steampipe.steamcontent.tnkjmec.com",
+        "steampowered.com.8686c.com",
+        "csgo.wmsj.cn",
+        "steamstatic.com.8686c.com",
+        "dota2.wmsj.cn",
+        "dl.steam.clngaa.com",
+        "wmsjsteam.com",
+        "st.dl.bscstorage.net",
+        "dl.steam.ksyna.com",
+        "st.dl.pinyuncloud.com"
+      ],
+      "domain_suffix": [
+        "steamusercontent.com",
+        "cm.steampowered.com",
+        "steamserver.net",
+        "steamchina.com",
+        "steamcontent.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "douyu.com",
+        "douyu.tv",
+        "doyonoc.com",
+        "oywtv.com",
+        "bytefcdnrd.com",
+        "douyucdn2.cn",
+        "douyutv.com",
+        "douyuscdn.com",
+        "douyuba.cn",
+        "douyucdn.cn",
+        "douyupcdn.cn",
+        "guguyuyin.com",
+        "edgesrv.com"
+      ]
+    }
+  ]
+}

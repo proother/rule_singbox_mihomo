@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bbf.org.cn",
+        "bjsbnet.com",
+        "chndoi.org",
+        "chndoi.com",
+        "wuxizazhi.net.cn",
+        "wuxizazhi.net",
+        "wuxizazhi.com",
+        "cnkidoi.com",
+        "chndoi.cn",
+        "wuxizazhi.com.cn",
+        "wuxizazhi.cn",
+        "cnkidoi.org",
+        "chndoi.com.cn",
+        "chndoi.net",
+        "cnki.net",
+        "cnkidoi.cn",
+        "cnkidoi.net"
+      ]
+    }
+  ]
+}

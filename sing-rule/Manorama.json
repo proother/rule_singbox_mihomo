@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "manoramayearbook.in",
+        "malayalamanorama.com",
+        "vanitaonline.com",
+        "vanitha.in",
+        "radiomango.fm",
+        "theman.in",
+        "manoramanews.com",
+        "manoramaonline.com",
+        "onmanorama.com",
+        "theweek.in",
+        "vanithaveedu.com",
+        "manorama.com"
+      ]
+    }
+  ]
+}

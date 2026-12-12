@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "v5-dy-o-abtest.zjcdn.com",
+        "lf3-static.bytednsdoc.com"
+      ],
+      "domain_suffix": [
+        "toutiao.com",
+        "douyinpic.com",
+        "douyincdn.com",
+        "douyinstatic.com",
+        "pstatp.com",
+        "douyinvod.com",
+        "idouyinvod.com",
+        "snssdk.com",
+        "ixiguavideo.com",
+        "amemv.com",
+        "ixigua.com"
+      ]
+    }
+  ]
+}

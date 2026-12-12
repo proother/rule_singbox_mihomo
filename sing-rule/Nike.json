@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "nike.com.hk",
+        "nikeinc.com.cn",
+        "nike.com.br",
+        "swoosh.com",
+        "swoo.sh",
+        "nikecloud.com",
+        "nikestore.com.au",
+        "nike.com",
+        "nikecdn.com",
+        "static-nike.com",
+        "niketracking.com"
+      ]
+    }
+  ]
+}

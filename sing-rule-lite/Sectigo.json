@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "sectigo.com",
+        "instantssl.com",
+        "enterprisessl.com",
+        "optimumssl.com",
+        "hackerguardian.com",
+        "positivessl.com",
+        "usertrust.com"
+      ]
+    }
+  ]
+}

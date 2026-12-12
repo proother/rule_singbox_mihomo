@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "oupengcloud.net",
+        "oupeng.com",
+        "opthink.cn",
+        "opfed.com",
+        "oupengcloud.cn",
+        "adbxb.cn",
+        "oupeng9.com",
+        "adbxb.com",
+        "oupeng.net.cn"
+      ]
+    }
+  ]
+}

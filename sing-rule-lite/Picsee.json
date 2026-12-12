@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "pse.is",
+        "picsee.co",
+        "pros.ee",
+        "picsee.pro",
+        "pics.ee",
+        "pise.pw"
+      ]
+    }
+  ]
+}

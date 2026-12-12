@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "stackapps.com",
+        "stackoverflowbusiness.com",
+        "mathoverflow.net",
+        "stackoverflowcareers.com",
+        "codeforaliving.io",
+        "sstatic.net",
+        "superuser.com",
+        "stackoverflow.com",
+        "tex-talk.net",
+        "stackmod.blog",
+        "stackoverflow.blog",
+        "blogoverflow.com",
+        "askubuntu.com",
+        "serverfault.com",
+        "stacksnippets.net",
+        "thesffblog.com",
+        "stackoverflow.email",
+        "stackexchange.com",
+        "stackoverflow.co",
+        "stackauth.com"
+      ]
+    }
+  ]
+}

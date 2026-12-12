@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "haiwaikan.com",
+        "olelive.com",
+        "iole.tv",
+        "olehd.com"
+      ],
+      "domain_keyword": [
+        "olevod"
+      ]
+    }
+  ]
+}

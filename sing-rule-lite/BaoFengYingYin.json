@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "baofeng.mobi",
+        "stormshow.cn",
+        "baofengtv.com",
+        "baofeng.com",
+        "bjtndao.org",
+        "bfimg.com",
+        "bfshow.cn",
+        "baofeng.net"
+      ]
+    }
+  ]
+}

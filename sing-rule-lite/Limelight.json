@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "llnw.net",
+        "limelight.com",
+        "lldns.net",
+        "llnw.com",
+        "llnwi.net",
+        "delvenetworks.com",
+        "llnwd.net",
+        "llnw-trials.com"
+      ]
+    }
+  ]
+}

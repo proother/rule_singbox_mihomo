@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "jos.com",
+        "hkbn.com.hk",
+        "hkbn.net",
+        "csifund.org",
+        "speedtest.com.hk",
+        "hkbnes.net"
+      ]
+    }
+  ]
+}

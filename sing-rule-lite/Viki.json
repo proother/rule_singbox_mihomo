@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "vikiplatform.com",
+        "kalhlspd-a.akamaihd.net",
+        "viki.io",
+        "twemoji.maxcdn.com",
+        "m-content-viki.s.llnwi.net",
+        "viki.com",
+        "viki.net",
+        "vikidash.akamaized.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "56che.com",
+        "cainiao-inc.net",
+        "cainiao.com.cn",
+        "xiaog.xyz",
+        "guoguo-app.com",
+        "cainiao.com",
+        "cainiaoyizhan.com",
+        "cainiao-inc.com",
+        "cainiao-inc.cn"
+      ]
+    }
+  ]
+}

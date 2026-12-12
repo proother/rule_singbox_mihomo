@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "smzdmimg.com",
+        "wanwuzhinan.com",
+        "zdm.net",
+        "zhidemai.com",
+        "faxianpindao.com",
+        "zdmimg.com",
+        "smzdm.com",
+        "valueq-sea.com",
+        "quaolai.com"
+      ]
+    }
+  ]
+}

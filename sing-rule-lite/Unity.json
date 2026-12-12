@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "unity3d.com",
+        "unityedu.cn",
+        "unityedu.com.cn",
+        "unitychina.cn",
+        "unity.cn",
+        "multiplay.cn",
+        "unity.com",
+        "unityedu.com",
+        "unity3dusercontent.com"
+      ]
+    }
+  ]
+}

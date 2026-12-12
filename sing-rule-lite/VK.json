@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "userapi.com",
+        "mvk.com",
+        "vk.com",
+        "vk-cdn.net",
+        "vk-cdn.me",
+        "vk.cc",
+        "vk-portal.net"
+      ]
+    }
+  ]
+}

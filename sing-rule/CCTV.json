@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cctvlibrary.cn",
+        "gjgbdszt.cn",
+        "livechina.com",
+        "ipanda.cn",
+        "cctvlibrary.com.cn",
+        "tvcc.com.cn",
+        "cnms.net.cn",
+        "cctvpic.com",
+        "cctvlib.cn",
+        "citv.net.cn",
+        "cntv.cn",
+        "cctvpro.com.cn",
+        "zggbdszt.cn",
+        "chinaepg.cn",
+        "chinalive.com",
+        "gjgbdszt.net.cn",
+        "cctvlib.com.cn",
+        "cntvwb.cn",
+        "xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s",
+        "ipanda.com",
+        "zggbdszt.net.cn",
+        "cctv.cn",
+        "livechina.cn",
+        "cctvpro.cn",
+        "xn--fiq53l6wcx3kp9bc7joo6apn8a.cn",
+        "tvcc.cn",
+        "ipanda.net",
+        "zygbdszt.net.cn",
+        "xn--kprv4ewxfr9cpxcc7joo6apn8a.cn",
+        "ipanda.com.cn",
+        "cctv.com",
+        "xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s",
+        "cntv.com.cn",
+        "olympicchannelchina.cn",
+        "gjgbdszt.com.cn",
+        "zggbdszt.com.cn",
+        "xn--fiq53l90et9fpncc7joo6apn8a.cn"
+      ]
+    }
+  ]
+}

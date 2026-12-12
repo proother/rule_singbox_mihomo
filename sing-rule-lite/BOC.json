@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bocifunds.cn",
+        "bocservices.com.cn",
+        "boccfc.cn",
+        "boccfc.cc",
+        "bocifunds.com.cn",
+        "bocichina.com.cn",
+        "bankofchina.com",
+        "bocichina.com",
+        "bocamchina.com",
+        "boc.cn",
+        "bocaviation.com",
+        "bocfullertonbank.com",
+        "bochkonline.com",
+        "bocgins.com",
+        "bocigroup.com",
+        "bocgi.com",
+        "ftcwifi.com",
+        "bocichina.cn",
+        "bocim.com",
+        "bocifunds.com",
+        "bochk.com",
+        "bank-of-china.com"
+      ]
+    }
+  ]
+}

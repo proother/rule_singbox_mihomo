@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "hnair.com",
+        "hainanairlines.com",
+        "hnacargo.com",
+        "hnair.net",
+        "10044.cn"
+      ],
+      "domain_keyword": [
+        "hnagroup"
+      ]
+    }
+  ]
+}

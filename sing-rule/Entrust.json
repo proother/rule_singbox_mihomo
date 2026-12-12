@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "entrustdatacard.com",
+        "entrust.net",
+        "affirmtrust.com",
+        "myatos.net",
+        "trendmicro.com",
+        "certificat2.com",
+        "atos.net"
+      ]
+    }
+  ]
+}

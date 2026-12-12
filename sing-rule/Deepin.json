@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "deepin.cn",
+        "deepin.org",
+        "linglong.dev",
+        "chinauos.com",
+        "deepin.io",
+        "uniontech.com",
+        "deepin.com"
+      ]
+    }
+  ]
+}

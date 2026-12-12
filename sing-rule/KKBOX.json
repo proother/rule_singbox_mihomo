@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "kkbox.com",
+        "kkbox.com.tw",
+        "kkbox-prime.com",
+        "kktv.me",
+        "kktix.com",
+        "kktv.com.tw",
+        "kk.stream",
+        "kfs.io",
+        "theater-kktv.cdn.hinet.net"
+      ]
+    }
+  ]
+}

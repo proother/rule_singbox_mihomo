@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bjesound.com",
+        "flymodem.cn",
+        "esound.cn",
+        "earlymen.com.cn",
+        "esound.vip",
+        "iotboss.cn",
+        "flymodem.net",
+        "flymodem.com.cn",
+        "esound.net.cn"
+      ]
+    }
+  ]
+}

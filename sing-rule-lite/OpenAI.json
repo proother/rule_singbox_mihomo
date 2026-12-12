@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "chat.openai.com.cdn.cloudflare.net",
+        "production-openaicom-storage.azureedge.net",
+        "openai-api.arkoselabs.com",
+        "openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net",
+        "openaicomproductionae4b.blob.core.windows.net",
+        "browser-intake-datadoghq.com",
+        "static.cloudflareinsights.com"
+      ],
+      "domain_suffix": [
+        "chatgpt.livekit.cloud",
+        "identrust.com",
+        "stripe.com",
+        "observeit.net",
+        "host.livekit.cloud",
+        "api.statsig.com",
+        "intercom.io",
+        "openaicom.imgix.net",
+        "auth0.com",
+        "chatgpt.com",
+        "algolia.net",
+        "turn.livekit.cloud",
+        "openaiapi-site.azureedge.net",
+        "intercomcdn.com",
+        "client-api.arkoselabs.com",
+        "launchdarkly.com",
+        "ai.com",
+        "featuregates.org",
+        "oaiusercontent.com",
+        "openai.com",
+        "segment.io",
+        "oaistatic.com",
+        "sentry.io",
+        "events.statsigapi.net"
+      ],
+      "domain_keyword": [
+        "openai"
+      ],
+      "ip_cidr": [
+        "64.23.132.171/32",
+        "24.199.123.28/32",
+        "24.199.123.28/32",
+        "64.23.132.171/32"
+      ]
+    }
+  ]
+}

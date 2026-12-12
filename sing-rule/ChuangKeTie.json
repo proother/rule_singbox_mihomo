@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "huoziyin.com",
+        "byfan.cn",
+        "ckt.cn",
+        "chuangkit.com",
+        "huoziyin.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "wasumedia.cn",
+        "wasu.tv",
+        "wasu.cn",
+        "hzman.net",
+        "hzdtv.tv",
+        "hzcnc.com"
+      ]
+    }
+  ]
+}

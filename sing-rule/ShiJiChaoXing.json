@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "nihaoafrica.org",
+        "jikeiot.cloud",
+        "hongbo100.com",
+        "lnlib.net",
+        "superlib.com",
+        "xuexi365.com.cn",
+        "cxbiji.com",
+        "ssvideo.cn",
+        "chaoxing.com",
+        "sslawy.com",
+        "ssreader.com.cn",
+        "xxtmail.com",
+        "nihaorwanda.cn",
+        "xuexi365.net",
+        "zaifan.com",
+        "uonline-sh.com",
+        "chaoxingv.com",
+        "ssvideo.com.cn",
+        "mti100.com",
+        "sslibrary.com",
+        "zhihang100.com",
+        "5read.com",
+        "ssreader.cn",
+        "xuexi365.com",
+        "chaoxing.cc",
+        "aichaoxing.com",
+        "16q.cn",
+        "uonline-sh.net",
+        "ylike.net",
+        "superlib.net",
+        "mndqlib.net",
+        "study360.com.cn",
+        "zaifan.com.cn"
+      ]
+    }
+  ]
+}

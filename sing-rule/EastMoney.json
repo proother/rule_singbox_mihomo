@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "dfcfs.com",
+        "zhaiba.com",
+        "dingqibao.com",
+        "samacn.org.cn",
+        "dingqibao.com.cn",
+        "xzsec.com",
+        "95021.com",
+        "18.com.cn",
+        "zhongcaisuo.com.cn",
+        "eastmoney.com",
+        "dingqibao.cn",
+        "dfcfs.cn",
+        "zhongcaisuo.cn",
+        "dfcfw.com",
+        "caifutong.com.cn",
+        "tiantianfunds.cn",
+        "emsec.hk",
+        "huoqibao.com.cn",
+        "dongfanglicaishi.com",
+        "18.cn",
+        "eastmoneyfutures.com",
+        "uufund.cn",
+        "caimi.cn",
+        "huoqibao.com",
+        "haitunzhibo.com",
+        "uufund.com",
+        "huoqibao.cn",
+        "txjhqh.com",
+        "caimi.com.cn",
+        "1234567.com.cn",
+        "langke.tv",
+        "zhongcaisuo.com",
+        "guba.com.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "viber.co.jp",
+        "rakuten.tw",
+        "rakuten.ca",
+        "rakuten.ne.jp",
+        "showtime.co.jp",
+        "rclon.com",
+        "o50.jp",
+        "r10s.com",
+        "r10s.jp",
+        "rebates.jp",
+        "ebates.com",
+        "rakuten.com.tw",
+        "r10.to",
+        "rakuten.com",
+        "viber.com",
+        "rakuten-static.com",
+        "rakuten.co.jp",
+        "infoseek.co.jp"
+      ]
+    }
+  ]
+}

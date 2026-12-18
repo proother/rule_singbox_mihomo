@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "thomsonreuters.co.kr",
+        "thomsonreuters.in",
+        "thomsonreuters.co.jp",
+        "thomsonreuters.co.nz",
+        "thomsonreuters.com.hk",
+        "sweetandmaxwell.co.uk",
+        "aranzadi.es",
+        "thomsonreuters.ru",
+        "corepublishingsolutions.com",
+        "reuters.tv",
+        "thomsonreuters.es",
+        "thomsonreuters.ca",
+        "thomsonreuters.co.uk",
+        "thomsonreuters.com.my",
+        "thomsonreuters.com.pe",
+        "thomsonreuters.com.ar",
+        "legaltracker.com",
+        "thomsonreuters.cn",
+        "reutersmedia.net",
+        "reuters.com",
+        "thomsonreutersmexico.com",
+        "tmsnrt.rs",
+        "thomsonreuters.com.br",
+        "reutersagency.cn",
+        "thomsonreuters.com.sg",
+        "thomsonreuters.com",
+        "livrariart.com.br",
+        "thomsonreuters.com.tr",
+        "thomsonreuters.com.au",
+        "elite.com",
+        "tr.com"
+      ]
+    }
+  ]
+}

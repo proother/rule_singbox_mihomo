@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "p16-tiktokcdn-com.akamaized.net",
+        "trae-api-sg.mchost.guru",
+        "lf16-pkgcdn.pitaya-clientai.com",
+        "lf16-effectcdn.byteeffecttos-g.com"
+      ],
+      "domain_suffix": [
+        "tiktokd.net",
+        "bytegecko-i18n.com",
+        "tiktokmusic.app",
+        "tiktokv.com",
+        "capcut.com",
+        "ibyteimg.com",
+        "tiktokcdn-us.com",
+        "capcutapi.com",
+        "marscode.com",
+        "ipstatp.com",
+        "trae.ai",
+        "muscdn.com",
+        "capcutstatic.com",
+        "byteoversea.com",
+        "sgpstatp.com",
+        "tiktok.com",
+        "ibytedtos.com",
+        "tiktokv.us",
+        "tiktokd.org",
+        "isnssdk.com",
+        "tiktokcdn.com",
+        "capcutapi.us",
+        "musical.ly",
+        "ttwebview.com",
+        "snssdk.com",
+        "tik-tokapi.com",
+        "bytedapm.com",
+        "byteintlapi.com"
+      ],
+      "domain_keyword": [
+        "musical.ly",
+        "tiktok"
+      ]
+    }
+  ]
+}

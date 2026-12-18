@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "vod-hls-uk-live.akamaized.net",
+        "vod-sub-uk-live.akamaized.net",
+        "vs-cmaf-push-uk-live.akamaized.net",
+        "aod-hls-uk-live.akamaized.net",
+        "vod-dash-ww-live.akamaized.net",
+        "aod-dash-uk-live.akamaized.net",
+        "as-dash-uk-live.akamaized.net",
+        "vod-thumb-ww-live.akamaized.net",
+        "vod-thumb-uk-live.akamaized.net",
+        "vod-dash-uk-live.akamaized.net",
+        "as-hls-uk-live.akamaized.net"
+      ],
+      "domain_suffix": [
+        "bbcchinese.com",
+        "bbc.co",
+        "bidi.net.uk",
+        "bbc.in",
+        "bbcpersian.com",
+        "bbc.com",
+        "bbcverticals.com",
+        "bbc.co.uk",
+        "bbcmedia.co.uk",
+        "bbcfmt.s.llnwi.net",
+        "bbc",
+        "bbc.net.uk",
+        "bbci.co",
+        "bbci.co.uk",
+        "bbcfmt.hs.llnwd.net"
+      ],
+      "domain_keyword": [
+        "bbcfmt",
+        "uk-live"
+      ]
+    }
+  ]
+}

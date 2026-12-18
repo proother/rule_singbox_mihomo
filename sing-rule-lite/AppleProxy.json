@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "play-edge.itunes.apple.com",
+        "tv.applemusic.com",
+        "hls-svod.itunes.apple.com",
+        "api-glb-sea.smoot.apple.com",
+        "cdn.apple-cloudkit.com",
+        "news-edge.apple.com",
+        "news-events.apple.com",
+        "devimages-cdn.apple.com",
+        "books.itunes.apple.com",
+        "gspe1-ssl.ls.apple.com",
+        "js-cdn.music.apple.com",
+        "mask-api.icloud.com",
+        "news-assets.apple.com",
+        "np-edge.itunes.apple.com",
+        "news-client.apple.com",
+        "testflight.apple.com",
+        "cvws.icloud-content.com",
+        "mask-h2.icloud.com",
+        "itunes.apple.com",
+        "developer.apple.com",
+        "uts-api.itunes.apple.com",
+        "apple.comscoreresearch.com",
+        "devstreaming-cdn.apple.com",
+        "docs-assets.developer.apple.com",
+        "sandbox.itunes.apple.com",
+        "lookup-api.apple.com",
+        "mask.icloud.com"
+      ],
+      "domain_suffix": [
+        "hls-amt.itunes.apple.com",
+        "ocsp.apple.com",
+        "appsto.re",
+        "cdn-apple.com",
+        "hls.itunes.apple.com",
+        "tv.apple.com",
+        "digicert.com",
+        "apps.apple.com",
+        "apple.news",
+        "audio-ssl.itunes.apple.com",
+        "blobstore.apple.com",
+        "apple-dns.net"
+      ]
+    }
+  ]
+}

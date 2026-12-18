@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "assets1.xboxlive.cn",
+        "cdn-qc.content.steamchina.com",
+        "dl.delivery.mp.microsoft.com",
+        "uplaypc-s-ubisoft.cdn.ubionline.com.cn",
+        "cdn-ws.content.steamchina.com",
+        "dl.steam.clngaa.com",
+        "st.dl.eccdnx.com",
+        "steampipe.steamcontent.tnkjmec.com",
+        "xz.pphimalayanrt.com",
+        "assets2.xboxlive.cn",
+        "cdn-ali.content.steamchina.com",
+        "epicgames-download1-1251447533.file.myqcloud.com",
+        "trts.baishancdnx.cn",
+        "tlu.dl.delivery.mp.microsoft.com",
+        "st.dl.bscstorage.net"
+      ],
+      "domain_suffix": [
+        "pdl.wow.battlenet.com.cn"
+      ]
+    }
+  ]
+}

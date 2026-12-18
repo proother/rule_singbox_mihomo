@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "dmrtb.cn",
+        "moxz.cn",
+        "domob.com.cn",
+        "domobnetwork.com",
+        "domob-inc.cn",
+        "domobcdn.cn",
+        "moxz.net",
+        "ugdesk.com",
+        "dmvideo.cn",
+        "duomeng.cn",
+        "duomeng.org",
+        "duomeng.net",
+        "dmvideo.net",
+        "domobcdn.com",
+        "dmvideo.mobi",
+        "domob-inc.com",
+        "modh.com.cn",
+        "modh.cn",
+        "dmrtb.com",
+        "dmrta.com",
+        "dmvideo.org",
+        "dmyouxi.com",
+        "domob.cn",
+        "domob.org",
+        "ugdesk.cn",
+        "dmaow.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "wheel-soft.com",
+        "dmm.hk",
+        "hibiki-site.com",
+        "cosmiccute.com",
+        "dmm.com",
+        "akatsukiworks.com",
+        "dmm.co.jp",
+        "minori.ph",
+        "akabeesoft2.com",
+        "akabeesoft3.com",
+        "ddo.jp",
+        "dmmrex.com",
+        "navismithapis-cdn.com",
+        "alicesoft.com",
+        "dmm-extension.com",
+        "dmmapis.com",
+        "api-p.videomarket.jp",
+        "tenco.cc"
+      ],
+      "ip_cidr": [
+        "203.104.209.7/32",
+        "203.104.209.7/32",
+        "125.6.189.7/32",
+        "125.6.189.7/32"
+      ]
+    }
+  ]
+}

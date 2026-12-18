@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "akamaihd.net",
+        "akamaistream.net",
+        "akamaiedge.net",
+        "akamai.com",
+        "akamai.net",
+        "akamaized.net"
+      ]
+    }
+  ]
+}

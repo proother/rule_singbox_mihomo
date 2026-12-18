@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "verisign.com.vn",
+        "verisign.com.sg",
+        "verisign.mobi",
+        "verisign.co.in",
+        "verisign.name",
+        "verisign.fr",
+        "verisign.jobs",
+        "verisign.us",
+        "verisign.in",
+        "verisign.ch",
+        "verisign.net",
+        "verisign.asia",
+        "verisign.pro",
+        "verisign.tw",
+        "verisign.hk",
+        "verisign.se",
+        "verisign.sg",
+        "verisign.com.au",
+        "verisign.info",
+        "verisign.biz",
+        "verisign.com.cn",
+        "verisign.de",
+        "verisign.co.uk",
+        "verisign.vn",
+        "verisigninc.com",
+        "verisign.com.br",
+        "verisign.com.hk",
+        "verisign.org",
+        "verisign.com",
+        "verisign.com.tw",
+        "verisign.com.es",
+        "verisign.es",
+        "verisign.dk"
+      ]
+    }
+  ]
+}

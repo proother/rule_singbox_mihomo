@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "photos.live.com",
+        "storage.msn.com",
+        "microsoftpersonalcontent.com",
+        "onedrive.com",
+        "sharepoint.com",
+        "skydrive.wns.windows.com",
+        "storage.live.com",
+        "oneclient.sfx.ms",
+        "sharepointonline.com",
+        "spoprod-a.akamaihd.net",
+        "livefilestore.com",
+        "onedrive.live.com",
+        "1drv.com"
+      ],
+      "domain_keyword": [
+        "onedrive",
+        "1drv",
+        "skydrive"
+      ]
+    }
+  ]
+}

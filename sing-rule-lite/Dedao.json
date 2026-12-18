@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "igetget.cn",
+        "ddmogo.com",
+        "luojilab.com",
+        "saolife.com",
+        "biji.com",
+        "sao.cn",
+        "mogoo.com",
+        "igetget.com"
+      ]
+    }
+  ]
+}

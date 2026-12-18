@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "keep.com",
+        "gotokeep.com",
+        "calorietech.com",
+        "keepcdn.com",
+        "keep.com.cn"
+      ]
+    }
+  ]
+}

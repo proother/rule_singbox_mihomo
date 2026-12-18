@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "jjwxc.com",
+        "jjycw.net",
+        "robook.com",
+        "jjwxc.net",
+        "jjwxc.org",
+        "chaba123.com",
+        "jjwxc.cn"
+      ],
+      "process_name": [
+        "com.jjwxc.reader"
+      ]
+    }
+  ]
+}

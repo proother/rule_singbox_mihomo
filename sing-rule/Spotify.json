@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "spotify.map.fastly.net",
+        "audio4-ak-spotify-com.akamaized.net",
+        "cdn-spotify-experiments.conductrics.com",
+        "spotify.com.edgesuite.net",
+        "spotify.map.fastlylb.net",
+        "heads-ak-spotify-com.akamaized.net"
+      ],
+      "domain_suffix": [
+        "byspotify.com",
+        "spotifycdn.net",
+        "tospotify.com",
+        "spotify-com.akamaized.net",
+        "scdn.co",
+        "spoti.fi",
+        "spotify.app.link",
+        "audio-ak-spotify-com.akamaized.net",
+        "heads4-ak-spotify-com.akamaized.net",
+        "spotifycodes.com",
+        "pscdn.co",
+        "spotifyforbrands.com",
+        "spotify.com",
+        "spotifycharts.com",
+        "spotilocal.com",
+        "spotifyjobs.com",
+        "spotify.design",
+        "spotify-everywhere.com",
+        "spotifycdn.com",
+        "spotifynewsroom.jp"
+      ],
+      "domain_keyword": [
+        "spotify"
+      ],
+      "ip_cidr": [
+        "35.186.224.47/32",
+        "35.186.224.47/32",
+        "104.154.127.126/32",
+        "104.154.127.126/32"
+      ],
+      "process_name": [
+        "com.spotify.music"
+      ]
+    }
+  ]
+}

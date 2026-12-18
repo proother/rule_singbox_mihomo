@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bithumb.com",
+        "liquid.com",
+        "aimoon.com",
+        "etherscan.io",
+        "bitcointalk.org",
+        "kucoin.com",
+        "sushi.com",
+        "poloniex.com",
+        "bibox.com",
+        "bybit.com",
+        "korbit.co.kr",
+        "debank.com",
+        "coinone.co.kr",
+        "bnbstatic.com",
+        "bntrace.com",
+        "bitfinex.com",
+        "huobi.com",
+        "coingecko.com",
+        "bittrex.com",
+        "binance.me",
+        "pancakeswap.finance",
+        "gate.io",
+        "coinmarketcap.com",
+        "okx.com",
+        "bnappzh.co",
+        "aicoin.com",
+        "binance.cc",
+        "aex.com",
+        "bnappzh.com",
+        "binance.im",
+        "binance.us",
+        "coinbase.com",
+        "ftx.com",
+        "coincheck.com",
+        "binance.com",
+        "bitstamp.net",
+        "kraken.com",
+        "okex.com",
+        "binance.cloud",
+        "uniswap.org",
+        "zb.com",
+        "bitmex.com",
+        "gemini.com"
+      ]
+    }
+  ]
+}

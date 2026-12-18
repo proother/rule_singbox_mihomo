@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "hupujrs.com",
+        "hupu.gg",
+        "hoopchina.com",
+        "hupu.io",
+        "hupucdn.com",
+        "hoopchina.com.cn",
+        "afpchinesesports.com",
+        "shihuo.cn",
+        "goalhi.cn",
+        "hellof1.com",
+        "vwanjia.com",
+        "hupu.com"
+      ]
+    }
+  ]
+}

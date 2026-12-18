@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "eagent.cn",
+        "sdrz12333.com",
+        "taikanglife.com.cn",
+        "sdhz12333.com",
+        "taikangph.com",
+        "taihealthcare.com",
+        "tanxingfuli.cn",
+        "jxch12333.com",
+        "qqhrch12333.com",
+        "tkhealthcare.com",
+        "95522.net.cn",
+        "tanxingfuli.com.cn",
+        "shzch12333.com",
+        "tkmedicare.com",
+        "tanxingfuli.com",
+        "taikang.net.cn",
+        "95522.cn",
+        "changhu12333.com",
+        "taikangonline.cn",
+        "taikanglife.net.cn",
+        "srch12333.cn",
+        "tk.cn",
+        "taikanginv.com",
+        "taikangzhijia.com",
+        "95522.com.cn",
+        "taikanglife.com",
+        "taikangonline.net.cn",
+        "taikangonline.net",
+        "taikangfoundation.org.cn",
+        "12333tc.com",
+        "bjsjsch12333.com",
+        "taikanglife.net",
+        "gzch12333.com",
+        "jmch12333.com",
+        "taikanglife.cn",
+        "taikang.com",
+        "tk-life.com",
+        "taikangonline.com"
+      ]
+    }
+  ]
+}

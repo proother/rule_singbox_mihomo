@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ccbhome.cn",
+        "ccblife-test.com.cn",
+        "ccbfund.cn",
+        "ccb-life.com.cn",
+        "ccbfund.com.cn",
+        "ccbintl.com.hk",
+        "ccbleasing.com",
+        "ccb.cn",
+        "ccbtrust.com.cn",
+        "ccbcos.com",
+        "ccbxt.com",
+        "ccbfund.com",
+        "ccb.com.cn",
+        "ccbfutures.com",
+        "ccbhome.net",
+        "ccbfutures.cn",
+        "ccb.com",
+        "ccbseoul.com"
+      ]
+    }
+  ]
+}

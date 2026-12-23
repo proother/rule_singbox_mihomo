@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "discordpartygames.com",
+        "discord.com",
+        "discord.dev",
+        "discord.gifts",
+        "airhornbot.com",
+        "discordapp.com",
+        "discord.co",
+        "discordsays.com",
+        "discord.tools",
+        "discordmerch.com",
+        "airhorn.solutions",
+        "discordapp.page.link",
+        "discord.gift",
+        "discordstatus.com",
+        "watchanimeattheoffice.com",
+        "discordactivities.com",
+        "discord.gg",
+        "discord.store",
+        "discord.new",
+        "discord.media",
+        "bigbeans.solutions",
+        "discordapp.io",
+        "discordcdn.com",
+        "discordapp.net",
+        "discord-activities.com",
+        "hammerandchisel.ssl.zendesk.com",
+        "discord.design",
+        "discord-attachments-uploads-prd.storage.googleapis.com",
+        "dis.gd"
+      ]
+    }
+  ]
+}

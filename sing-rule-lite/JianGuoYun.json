@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "nutstorehq.com",
+        "jianguopuzi.com",
+        "gdfgq.club",
+        "nutstore.net",
+        "jianguoyun.com"
+      ]
+    }
+  ]
+}

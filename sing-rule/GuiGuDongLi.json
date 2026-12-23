@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "enet16.net",
+        "mydor.com",
+        "ezhu.com",
+        "xingzhiheyi.com",
+        "ciweekforum.com",
+        "enet369.com",
+        "enet16.com",
+        "ezhu.cn",
+        "enet16.com.cn",
+        "enet.com.cn",
+        "enet16.cn"
+      ]
+    }
+  ]
+}

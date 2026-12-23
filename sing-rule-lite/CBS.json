@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cbs.com",
+        "cbsig.net",
+        "paramountplus.com",
+        "cbssports.com",
+        "cbsi.video",
+        "cbsservice.aws.syncbak.com",
+        "pplusstatic.com",
+        "showtime.com",
+        "cbspressexpress.com",
+        "cbsstatic.com",
+        "cbsivideo.com",
+        "cbsstore.com",
+        "plutotv.net",
+        "cbsradio.com",
+        "amlg.io",
+        "cbsi.com",
+        "viacomcbs.com",
+        "cbsnews.com",
+        "cbssvideo.com",
+        "cbsi.live.ott.irdeto.com",
+        "pluto.tv",
+        "paramount.com",
+        "cbsaavideo.com",
+        "cbsiam.com",
+        "cbsinteractive.com",
+        "cbsplaylistserver.aws.syncbak.com",
+        "viacomcbspressexpress.com",
+        "viacbs.com",
+        "mtvnservices.com",
+        "cbsistatic.com",
+        "cbstelevisioncity.com",
+        "viacom.com",
+        "cbscorporation.com",
+        "cbsimg.net"
+      ]
+    }
+  ]
+}

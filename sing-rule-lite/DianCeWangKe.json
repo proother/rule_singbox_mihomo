@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "qcers.net",
+        "pgyer.im",
+        "pgyer.cc",
+        "qcers.com",
+        "xcxwo.com",
+        "pgyer.com",
+        "testin.im",
+        "tracup.com"
+      ]
+    }
+  ]
+}

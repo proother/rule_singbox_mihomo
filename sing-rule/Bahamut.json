@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "bahamut.akamaized.net"
+      ],
+      "domain_suffix": [
+        "hinet.net",
+        "digicert.com",
+        "bahamut.com.tw",
+        "gamer.com.tw",
+        "viblast.com",
+        "gvt1.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "adidas.ie",
+        "adidas.cz",
+        "adidas.nl",
+        "adidas.ru",
+        "adidas.at",
+        "adidas.de",
+        "adidas.be",
+        "adidas.com.cn",
+        "adidas.hu",
+        "adidas.se",
+        "adidas.ch",
+        "adidas.pl",
+        "adidas.com",
+        "adidas.com.sa",
+        "adidas.co.in",
+        "adidas.co.uk",
+        "adidas.com.tw",
+        "adidas.it",
+        "adidas.dk"
+      ]
+    }
+  ]
+}

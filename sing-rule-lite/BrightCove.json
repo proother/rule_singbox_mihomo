@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "boltdns.net",
+        "brightcove.services",
+        "zencoder.com",
+        "brightcove.net",
+        "videojs.com",
+        "bcvp0rtal.com",
+        "bcovlive-a.akamaihd.net",
+        "bcove.video",
+        "bcsecure01-a.akamaihd.net",
+        "brightcove.imgix.net",
+        "brightcove.com",
+        "brightcovecdn.com",
+        "zencdn.net",
+        "bcovlive.io"
+      ]
+    }
+  ]
+}

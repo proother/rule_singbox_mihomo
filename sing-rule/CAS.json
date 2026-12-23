@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "sciencechina.cn",
+        "csci.ac.cn",
+        "open-search.org",
+        "ipres2020.cn",
+        "csdl.net.cn",
+        "grc-oa.org.cn",
+        "csdl.org.cn",
+        "dataintelligence.ac.cn",
+        "sciencechina.net.cn",
+        "stmjsociety.com",
+        "ndpp.ac.cn",
+        "hitech.ac.cn",
+        "cnegov.com",
+        "openinnovation.cn",
+        "stpaper.cn",
+        "berlin8.org",
+        "openinnoviation.cn",
+        "cnegov.org",
+        "cscd.ac.cn",
+        "lndx.ac.cn",
+        "acas.ac.cn",
+        "chinaxiv.org",
+        "sciencechina.ac.cn",
+        "infotech.ac.cn",
+        "modernization.ac.cn",
+        "csci.net.cn",
+        "chinaxiv.net",
+        "cjstp.cn",
+        "lis.ac.cn",
+        "jdis.org",
+        "iauthor.cn",
+        "chinaxiv.com",
+        "progchem.ac.cn",
+        "sciencechina.org.cn",
+        "csdl.ac.cn",
+        "sciencefocus.ac.cn",
+        "museum.ac.cn",
+        "chinaxiv.cn",
+        "agklab.cn",
+        "biotech.ac.cn",
+        "nsl.ac.cn",
+        "las.ac.cn",
+        "iauthor.ac.cn"
+      ]
+    }
+  ]
+}

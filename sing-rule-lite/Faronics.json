@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "faronics.com",
+        "faronics.tech",
+        "faronics.ca",
+        "deepfreeze.eu",
+        "deepfreeze.com",
+        "clickedu.co.uk",
+        "deepfreeze.tech",
+        "faronics.kayako.com",
+        "deepfreeze.co.uk",
+        "faronicslabs.com",
+        "deepfreeze.net",
+        "faronics.com.sg",
+        "faronics.com.au",
+        "faronicswise.co.uk",
+        "faronicswise.com",
+        "deepfreeze.com.br",
+        "faronics.co.uk",
+        "faronics.eu"
+      ]
+    }
+  ]
+}

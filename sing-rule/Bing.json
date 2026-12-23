@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bing.com.cn",
+        "bing.net",
+        "bingsandbox.com",
+        "bingads.com",
+        "bingapistatistics.com",
+        "bingworld.com",
+        "bing.com",
+        "bingagencyawards.com",
+        "bingvisualsearch.com"
+      ]
+    }
+  ]
+}

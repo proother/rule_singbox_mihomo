@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "dcalivedazn.akamaized.net",
+        "logx.optimizely.com",
+        "dca-ll-livedazn-dznlivejp.s.llnwi.net",
+        "dazn.com",
+        "dazn-api.com",
+        "indazn.com",
+        "d151l6v8er5bdm.cloudfront.net",
+        "indaznlab.com",
+        "dc2-vodhls-perform.secure.footprint.net",
+        "s.yimg.jp",
+        "control.kochava.com",
+        "dca-ll-voddazn-dznvodjp.s.llnwi.net",
+        "intercom.io",
+        "d1sgwhnao7452x.cloudfront.net",
+        "dcblivedazn.akamaized.net",
+        "sentry.io",
+        "dazndn.com"
+      ],
+      "domain_keyword": [
+        "voddazn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "assets1.xboxlive.com",
+        "content.cdp.bethesda.net",
+        "level3.blizzard.com",
+        "steampipe-partner.akamaized.net",
+        "steam.ru.qtlglb.com",
+        "steam.eca.qtlglb.com",
+        "edge.steam-dns.top.comcast.net",
+        "blzddist1-a.akamaihd.net",
+        "xvcf1.xboxlive.com",
+        "gog-cdn-lumen.secure2.footprint.net",
+        "download.cdp.bethesda.net",
+        "packagespc.xboxlive.com",
+        "steampipe.akamaized.net",
+        "download.hikarifield.co.jp",
+        "gamedownloads-rockstargames-com.akamaized.net",
+        "origin-a.akamaihd.net",
+        "eu.cdn.blizzard.com",
+        "blizzard.gcdn.cloudn.co.kr",
+        "us.cdn.blizzard.com",
+        "client.hikarifield.co.jp",
+        "ssl-lvlt.cdn.ea.com",
+        "steam.naeu.qtlglb.com",
+        "download2.epicgames.com",
+        "uplaypc-s-ubisoft.cdn.ubionline.com.cn",
+        "blzddistkr1-a.akamaihd.net",
+        "download.epicgames.com",
+        "steamusercontent-a.akamaihd.net",
+        "assets2.xboxlive.com",
+        "epicgames-download1.akamaized.net",
+        "kr.cdn.blizzard.com",
+        "download4.epicgames.com",
+        "download3.epicgames.com",
+        "xvcf2.xboxlive.com",
+        "download.dm.origin.com",
+        "steampipe-kr.akamaized.net",
+        "fastly-download.epicgames.com"
+      ],
+      "domain_suffix": [
+        "dyn.riotcdn.net",
+        "steamcontent.com",
+        "cdn.ubi.com"
+      ]
+    }
+  ]
+}

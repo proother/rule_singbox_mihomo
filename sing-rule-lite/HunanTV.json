@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "hitv.com",
+        "tazai.com",
+        "hifuntv.com",
+        "imgo.tv",
+        "mgtv.com",
+        "hunaniptv.com",
+        "hunantv.com"
+      ]
+    }
+  ]
+}

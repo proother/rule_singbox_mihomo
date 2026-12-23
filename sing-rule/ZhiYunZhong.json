@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "appgrub.com",
+        "optaim.com",
+        "iapprank.com",
+        "optaim.cn",
+        "igo52.com",
+        "iappad.com",
+        "cloudau.cn",
+        "2taobao2jd.com"
+      ]
+    }
+  ]
+}

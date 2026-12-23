@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "jwpltx.com",
+        "jwplatform.com",
+        "jwpsrv.com",
+        "jwplayer.com",
+        "jwpcdn.com"
+      ]
+    }
+  ]
+}

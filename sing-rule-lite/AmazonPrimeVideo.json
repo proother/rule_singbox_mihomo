@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "dmqdd6hw24ucf.cloudfront.net",
+        "d27xxe7juh1us6.cloudfront.net",
+        "d22qjgkvxw22r6.cloudfront.net",
+        "d25xi40x97liuc.cloudfront.net",
+        "d1v5ir2lpwr8os.cloudfront.net"
+      ],
+      "domain_suffix": [
+        "media-amazon.com",
+        "aiv-delivery.net",
+        "amazonvideo.com",
+        "primevideo.tv",
+        "primevideo.info",
+        "llnwd.net",
+        "atv-ps.amazon.com",
+        "amazonprimevideo.com.cn",
+        "amazonprimevideo.cn",
+        "primevideo.org",
+        "primevideo.cc",
+        "amazonprimevideos.com",
+        "primevideo.com",
+        "fls-na.amazon.com",
+        "prime-video.com",
+        "amazonvideo.cc",
+        "aiv-cdn.net",
+        "avodmp4s3ww-a.akamaihd.net",
+        "pv-cdn.net"
+      ],
+      "domain_keyword": [
+        "avoddashs"
+      ]
+    }
+  ]
+}

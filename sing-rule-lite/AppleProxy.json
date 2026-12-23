@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "play-edge.itunes.apple.com",
+        "api-glb-sea.smoot.apple.com",
+        "mask-h2.icloud.com",
+        "testflight.apple.com",
+        "docs-assets.developer.apple.com",
+        "hls-svod.itunes.apple.com",
+        "devstreaming-cdn.apple.com",
+        "mask.icloud.com",
+        "news-edge.apple.com",
+        "np-edge.itunes.apple.com",
+        "news-events.apple.com",
+        "cdn.apple-cloudkit.com",
+        "mask-api.icloud.com",
+        "books.itunes.apple.com",
+        "uts-api.itunes.apple.com",
+        "news-client.apple.com",
+        "sandbox.itunes.apple.com",
+        "cvws.icloud-content.com",
+        "itunes.apple.com",
+        "news-assets.apple.com",
+        "devimages-cdn.apple.com",
+        "gspe1-ssl.ls.apple.com",
+        "apple.comscoreresearch.com",
+        "tv.applemusic.com",
+        "js-cdn.music.apple.com",
+        "developer.apple.com",
+        "lookup-api.apple.com"
+      ],
+      "domain_suffix": [
+        "hls.itunes.apple.com",
+        "apple.news",
+        "audio-ssl.itunes.apple.com",
+        "digicert.com",
+        "cdn-apple.com",
+        "apps.apple.com",
+        "ocsp.apple.com",
+        "hls-amt.itunes.apple.com",
+        "apple-dns.net",
+        "tv.apple.com",
+        "appsto.re",
+        "blobstore.apple.com"
+      ]
+    }
+  ]
+}

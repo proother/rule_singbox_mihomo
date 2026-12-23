@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "gorin.jp",
+        "tver.co.jp",
+        "screens-lab.jp",
+        "tver.jp",
+        "edge.api.brightcove.com",
+        "dogatch.jp"
+      ]
+    }
+  ]
+}

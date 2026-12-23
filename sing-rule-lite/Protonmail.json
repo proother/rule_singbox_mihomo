@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "proton.me",
+        "protonmail.ch",
+        "protonmail.com",
+        "pm.me",
+        "protonstatus.com"
+      ]
+    }
+  ]
+}
